@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 063679187724c244eb66e9133dd59085, type: 3}
+  m_Name: SpecialInfo
+  m_EditorClassIdentifier: 
+  UpgradeWave: 0c0000001000000016000000
+  SpecialInfoArr:
+  - SpecialType: 0
+    IconSprite: {fileID: -463886282043152169, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+    Name: "\uBA40\uD2F0 \uBBF8\uC0AC\uC77C"
+    Desc: "\uBBF8\uC0AC\uC77C\uB4E4\uC774 \uD558\uB298\uC5D0\uC11C \uB5A8\uC5B4\uC9C4\uB2E4\uB124."
+    UpgradeData:
+    - Index: 0
+      Value: 5
+      Name: "\uCFE8\uD0C0\uC784 \uAC10\uC18C"
+      Desc: "\uC7AC\uC0AC\uC6A9 \uB300\uAE30\uC2DC\uAC04\uC774 \uAC10\uC18C\uD55C\uB2E4\uB124."
+      IconSprite: {fileID: 7798681555086196781, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 9
+    - Index: 1
+      Value: 1
+      Name: "\uBC94\uC704 \uC99D\uAC00"
+      Desc: "\uD3ED\uBC1C \uBC94\uC704\uAC00 \uC99D\uAC00\uD55C\uB2E4\uB124."
+      IconSprite: {fileID: 170811421472276856, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 99
+    - Index: 2
+      Value: 2
+      Name: "\uBBF8\uC0AC\uC77C \uC99D\uAC00"
+      Desc: "\uB354 \uB9CE\uC740 \uBBF8\uC0AC\uC77C\uC774 \uBC1C\uC0AC \uB41C\uB2E4\uB124."
+      IconSprite: {fileID: 8335134092654430531, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 99
+    UpgradeCountArr: 
+    Cooltime: 30
+    Damage: 6
+    Duration: 0
+    Size: 2
+    Radius: 1
+    Count: 8
+    IsUseCount: 0
+  - SpecialType: 1
+    IconSprite: {fileID: 2728833149681497425, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+    Name: "\uC0E4\uD06C"
+    Desc: "\uC77C\uC815 \uAC70\uB9AC \uC774\uB3D9 \uD6C4 \uD3ED\uBC1C\uD558\uB294
+      \uC0C1\uC5B4 \uD3ED\uD0C4\uC744 \uC18C\uD658\uD55C\uB2E4\uB124."
+    UpgradeData:
+    - Index: 0
+      Value: 5
+      Name: "\uCFE8\uD0C0\uC784 \uAC10\uC18C"
+      Desc: "\uC7AC\uC0AC\uC6A9 \uB300\uAE30\uC2DC\uAC04\uC774 \uAC10\uC18C\uD55C\uB2E4\uB124."
+      IconSprite: {fileID: 7798681555086196781, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 9
+    - Index: 1
+      Value: 1.5
+      Name: "\uBC94\uC704 \uC99D\uAC00"
+      Desc: "\uC0E4\uD06C\uAC00 \uCE60\uD558\uB294 \uBC94\uC704\uC640 \uD3ED\uBC1C\uD558\uB294
+        \uBC94\uC704\uAC00 \uCEE4\uC9C4\uB2E4\uB124."
+      IconSprite: {fileID: 170811421472276856, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 3
+    - Index: 2
+      Value: 2
+      Name: "\uB370\uBBF8\uC9C0 \uC99D\uAC00"
+      Desc: "\uC774\uB3D9 \uBC0F \uD3ED\uBC1C \uC2DC \uC8FC\uB294 \uD53C\uD574\uB7C9\uC774
+        \uC99D\uAC00\uD55C\uB2E4\uB124."
+      IconSprite: {fileID: -1482982861491048819, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 4
+    UpgradeCountArr: 
+    Cooltime: 30
+    Damage: 2
+    Duration: 0
+    Size: 1
+    Radius: 3
+    Count: 0
+    IsUseCount: 0
+  - SpecialType: 2
+    IconSprite: {fileID: -1230345949573803216, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+    Name: "\uBA54\uAC00\uD3F0 \uB808\uC774\uC800"
+    Desc: "\uC5F0\uC5B4\uB97C \uAD00\uD1B5\uD558\uB294 \uB808\uC774\uC800\uB97C \uC18C\uD658\uD55C\uB2E4\uB124."
+    UpgradeData:
+    - Index: 0
+      Value: 1
+      Name: "\uBA54\uAC00\uD3F0 \uC99D\uAC00"
+      Desc: "\uC18C\uD658\uD558\uB294 \uBA54\uAC00\uD3F0\uC774 \uB354 \uB9CE\uC544
+        \uC9C4\uB2E4\uB124."
+      IconSprite: {fileID: -1230345949573803216, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 2
+    - Index: 1
+      Value: 5
+      Name: "\uCFE8\uD0C0\uC784 \uAC10\uC18C"
+      Desc: "\uC7AC\uC0AC\uC6A9 \uB300\uAE30 \uC2DC\uAC04\uC774 \uAC10\uC18C \uD55C\uB2E4\uB124."
+      IconSprite: {fileID: 7798681555086196781, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 9
+    - Index: 2
+      Value: 15
+      Name: "\uBC94\uC704 \uC99D\uAC00"
+      Desc: "\uBA54\uAC00\uD3F0\uC758 \uD68C\uC804 \uAC01\uB3C4\uAC00 \uB354 \uC99D\uAC00
+        \uD55C\uB2E4\uB124."
+      IconSprite: {fileID: 170811421472276856, guid: 60255f0c0fb7c814c89c3015d62a7fcd, type: 3}
+      SkillType: 1
+      MaxCount: 9
+    UpgradeCountArr: 
+    Cooltime: 30
+    Damage: 1.5
+    Duration: 0.5
+    Size: 0
+    Radius: 15
+    Count: 0
+    IsUseCount: 0

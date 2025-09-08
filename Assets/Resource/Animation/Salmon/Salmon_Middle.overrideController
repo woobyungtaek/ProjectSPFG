@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Salmon_Middle
+  m_Controller: {fileID: 9100000, guid: d2bfd3d529cf0c44e91fde182e90a023, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 73421429e3d4d074cb7b1f5e86aeeda8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ec30367ccb3fd2b4e9cb7d634dfd5c47, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 52514e119608a0d4bb358f915d925a87, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9639d46e651c453409dbc0421ac438b2, type: 2}

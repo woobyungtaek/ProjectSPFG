@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9221071add24dff43a3e75dcb480e675, type: 3}
+  m_Name: SalmonInfos
+  m_EditorClassIdentifier: 
+  SalmonInfoArr:
+  - MoveSpeed: 40
+    RecognitionRange: 0.3
+    InkSize: 0.5
+    DieInkSize: 1
+    HitboxRadius: 0.07
+    Att_Offset: {x: -0.12, y: 0.04}
+    Att_Size: {x: 0.2, y: 0.4}
+    HP: 2
+    Damage: 1
+    AniController: {fileID: 22100000, guid: 05f0268bdce4b554eaa4c22b20cc8404, type: 2}
+    Score: 1
+    EggCount: 1
+  - MoveSpeed: 37
+    RecognitionRange: 0.4
+    InkSize: 1
+    DieInkSize: 1.5
+    HitboxRadius: 0.13
+    Att_Offset: {x: -0.18, y: 0.09}
+    Att_Size: {x: 0.32, y: 0.64}
+    HP: 4
+    Damage: 1
+    AniController: {fileID: 22100000, guid: f8d40667a2479dd4a892677654a0f106, type: 2}
+    Score: 3
+    EggCount: 2
+  - MoveSpeed: 34
+    RecognitionRange: 0.5
+    InkSize: 1.5
+    DieInkSize: 2
+    HitboxRadius: 0.16
+    Att_Offset: {x: -0.24, y: 0.2}
+    Att_Size: {x: 0.4, y: 0.8}
+    HP: 8
+    Damage: 1
+    AniController: {fileID: 22100000, guid: 90e1f730b2e332b46b077ed6875c6ff1, type: 2}
+    Score: 10
+    EggCount: 5
